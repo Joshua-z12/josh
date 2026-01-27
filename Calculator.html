@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELITE TITAN CONSTRUCTION</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+ <!-- Header -->
+    <header id="header">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex items-center space-x-2">
+                    <i class="logo"><img src="img/IMG-20260105-WA0024.jpg"  alt="logo"></i>
+                    <span class="text-1xl font-bold">Elite Titan Construction</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                 <nav class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="Gallery.html" class="nav-link">Gallery</a>
+                    <a href="Calculator.html" class="nav-link">Quotation</a>
+                    <a href="Contact Us.html" class="nav-link">Contact Us</a>
+                    <a href="About US.html" class="nav-link">About Us</a>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <!-- Theme Toggle -->
+                    <div class="theme-toggle" id="themeToggle">
+                        <div class="theme-toggle-slider">
+                            <i class="fas fa-sun text-yellow-500 text-xs"></i>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button class="md:hidden text-2xl" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="flex justify-end mb-8">
+            <button class="text-2xl" id="closeMobileMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="flex flex-col space-y-4">
+            <a href="index.html" class="nav-link text-xl mobile-nav-link">Home</a>
+            <a href="Gallery.html" class="nav-link text-xl mobile-nav-link">Gallery</a>
+            <a href="Calculator.html" class="nav-link text-xl mobile-nav-link">Quotation</a>
+            <a href="Contact Us.html" class="nav-link text-xl mobile-nav-link">Contact Us</a>
+            <a href="About US.html" class="nav-link text-xl mobile-nav-link">About Us</a>
+        </nav>
+    </div>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div id="particles-js"></div>
+        <div class="container mx-auto px-4 hero-content text-center text-white paddingt-1x">
+            <div data-aos="fade-up">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6">Get an Estimate Price</h1>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                    <button class="btn-primary"><a href="#here">Get a Quote</a></button>
+                   
+                </div>
+            </div>
+
+    </section>
+
+  <!-- Price Calculator Section -->
+    <section id="calculator" class="py-20">
+        <div class="container mx-auto px-4" id="here">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Price Calculator</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-600 to-cyan-500 mx-auto mb-4"></div>
+                <p class="text-xl opacity-80">Get an instant estimate for your aluminium project</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="calculator-container" data-aos="fade-up">
+                    <form id="priceCalculator">
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <!-- Product Type -->
+                            <div>
+                                <label class="block mb-2 font-semibold">Product Type</label>
+                                <select id="productType" class="calc-input" required>
+                                    <option value="">Select Product</option>
+                                    <option value="windows">Windows</option>
+                                    <option value="structural">Galaxy Door</option>
+                                    <option value="cladding">Slinding Door</option>
+                                    <option value="railings">Folding Door</option>
+                                    <option value="custom">railings and Balustrades</option>
+                                </select>
+                            </div>
+
+                            <!-- Material Grade -->
+                            <div>
+                                <label class="block mb-2 font-semibold">Material Grade</label>
+                                <select id="materialGrade" class="calc-input" required>
+                                    <option value="">Select Grade</option>
+                                    <option value="standard">Standard (6063-T5)</option>
+                                    <option value="premium">Premium (6061-T6)</option>
+                                    <option value="marine">Marine Grade (5083)</option>
+                                    <option value="architectural">Architectural (6005A)</option>
+                                </select>
+                            </div>
+
+                            <!-- Finish Type -->
+                            <div>
+                                <label class="block mb-2 font-semibold">Finish Type</label>
+                                <select id="finishType" class="calc-input" required>
+                                    <option value="">Select Finish</option>
+                                    <option value="mill">Mill Finish</option>
+                                    <option value="anodized">Anodized</option>
+                                    <option value="powder">Powder Coated</option>
+                                    <option value="wood">Wood Grain</option>
+                                </select>
+                            </div>
+
+                            <!-- Color -->
+                            <div>
+                                <label class="block mb-2 font-semibold">Color</label>
+                                <select id="colorType" class="calc-input" required>
+                                    <option value="">Select Color</option>
+                                    <option value="silver">Silver/Natural</option>
+                                    <option value="white">White</option>
+                                    <option value="black">Black</option>
+                                    <option value="bronze">Bronze</option>
+                                    <option value="custom">Custom Color</option>
+                                </select>
+                            </div>
+
+                            <!-- Dimensions -->
+                            <div>
+                                <label class="block mb-2 font-semibold">Width (meters)</label>
+                                <input type="number" id="width" class="calc-input" placeholder="Enter width" min="0.1" step="0.1" required>
+                            </div>
+
+                            <div>
+                                <label class="block mb-2 font-semibold">Height (meters)</label>
+                                <input type="number" id="height" class="calc-input" placeholder="Enter height" min="0.1" step="0.1" required>
+                            </div>
+
+                            <!-- Quantity -->
+                            <div>
+                                <label class="block mb-2 font-semibold">Quantity</label>
+                                <input type="number" id="quantity" class="calc-input" placeholder="Enter quantity" min="1" value="1" required>
+                            </div>
+
+                            <!-- Thickness -->
+                            <div>
+                                <label class="block mb-2 font-semibold">Thickness (mm)</label>
+                                <select id="thickness" class="calc-input" required>
+                                    <option value="">Select Thickness</option>
+                                    <option value="1.5">1.5mm</option>
+                                    <option value="2.0">2.0mm</option>
+                                    <option value="2.5">2.5mm</option>
+                                    <option value="3.0">3.0mm</option>
+                                    <option value="4.0">4.0mm</option>
+                                    <option value="5.0">5.0mm</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Additional Options -->
+                        <div class="mb-6">
+                            <label class="block mb-2 font-semibold">Additional Options</label>
+                            <div class="grid md:grid-cols-3 gap-4">
+                                <label class="flex items-center space-x-2 cursor-pointer">
+                                    <input type="checkbox" id="installation" class="w-5 h-5">
+                                    <span>Installation Service</span>
+                                </label>
+                                <label class="flex items-center space-x-2 cursor-pointer">
+                                    <input type="checkbox" id="delivery" class="w-5 h-5">
+                                    <span>Delivery</span>
+                                </label>
+                                <label class="flex items-center space-x-2 cursor-pointer">
+                                    <input type="checkbox" id="warranty" class="w-5 h-5">
+                                    <span>Extended Warranty</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Calculate Button -->
+                        <button type="submit" class="btn-primary w-full text-xl py-4">
+                            <i class="fas fa-calculator mr-2"></i> Calculate Price
+                        </button>
+                    </form>
+
+                    <!-- Price Display -->
+                    <div id="priceResult" class="mt-8 hidden">
+                        <div class="price-display">
+                            <div class="text-lg mb-2">Estimated Total</div>
+                            <div id="totalPrice">$0.00</div>
+                        </div>
+                        <div class="mt-6 p-6 rounded-lg" style="background: var(--card-light);" >
+                            <h4 class="text-xl font-bold mb-4 headc">Price Breakdown</h4>
+                            <div class="space-y-3">
+                                <div class="flex justify-between headc">
+                                    <span>Base Price:</span>
+                                    <span id="basePrice" class="font-semibold">$0.00</span>
+                                </div>
+                                <div class="flex justify-between headc">
+                                    <span>Material Cost:</span>
+                                    <span id="materialCost" class="font-semibold">$0.00</span>
+                                </div>
+                                <div class="flex justify-between headc">
+                                    <span>Finish Cost:</span>
+                                    <span id="finishCost" class="font-semibold">$0.00</span>
+                                </div>
+                                <div class="flex justify-between headc">
+                                    <span>Additional Services:</span>
+                                    <span id="additionalCost" class="font-semibold">$0.00</span>
+                                </div>
+                                <div class="border-t-2 pt-3 flex justify-between text-xl font-bold headc">
+                                    <span>Total:</span>
+                                    <span id="finalPrice">$0.00</span>
+                                </div>
+                            </div>
+                            <button class="btn-primary w-full mt-6">
+                                <i class="fas fa-file-download mr-2"></i> Download Quote
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-20" style="background: var(--bg-light);">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 headc">Our Process</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-600 to-cyan-500 mx-auto mb-4"></div>
+                <p class="text-xl opacity-80">From concept to completion</p>
+            </div>
+
+            <div class="timeline">
+                <!-- Step 1 -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="md:text-right">
+                            <div class="neu-card">
+                                <h3 class="text-2xl font-bold mb-3">1. Consultation</h3>
+                                <p class="opacity-80">
+                                    We begin with a detailed consultation to understand your requirements, budget, and timeline. Our experts provide professional advice and recommendations.
+                                </p>
+                            </div>
+                        </div>
+                        <div></div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div></div>
+                        <div>
+                            <div class="neu-card">
+                                <h3 class="text-2xl font-bold mb-3">2. Design & Planning</h3>
+                                <p class="opacity-80">
+                                    Our design team creates detailed plans and 3D models. We refine the design based on your feedback until it perfectly matches your vision.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="md:text-right">
+                            <div class="neu-card">
+                                <h3 class="text-2xl font-bold mb-3">3. Manufacturing</h3>
+                                <p class="opacity-80">
+                                    Using state-of-the-art equipment and premium materials, we manufacture your aluminium products with precision and quality control at every stage.
+                                </p>
+                            </div>
+                        </div>
+                        <div></div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div></div>
+                        <div>
+                            <div class="neu-card">
+                                <h3 class="text-2xl font-bold mb-3">4. Quality Testing</h3>
+                                <p class="opacity-80">
+                                    Every product undergoes rigorous quality testing to ensure it meets industry standards and our high-quality benchmarks before delivery.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="md:text-right">
+                            <div class="neu-card">
+                                <h3 class="text-2xl font-bold mb-3">5. Installation</h3>
+                                <p class="opacity-80">
+                                    Our skilled installation team ensures proper fitting and setup. We handle everything professionally, minimizing disruption to your schedule.
+                                </p>
+                            </div>
+                        </div>
+                        <div></div>
+                    </div>
+                </div>
+
+                <!-- Step 6 -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div></div>
+                        <div>
+                            <div class="neu-card">
+                                <h3 class="text-2xl font-bold mb-3">6. After-Sales Support</h3>
+                                <p class="opacity-80">
+                                    We provide comprehensive after-sales support, including maintenance services and warranty coverage to ensure your complete satisfaction.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/+263782730889" class="whatsapp-float" target="_blank" aria-label="Chat with us on WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="whatsapp-icon">
+    </a>
+
+
+<!-- Footer -->
+    <footer class="py-12 headc" style="background: var(--card-light); border-top: 1px solid rgba(0,0,0,0.1);">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i class="logo"><img src="img/IMG-20260105-WA0024.jpg"  alt="logo"></i>
+                        <span class="text-2xl font-bold">Elite Titan Construction</span>
+                    </div>
+                    <p class="opacity-80 mb-4">
+                        We live for a challange.
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="https://www.facebook.com/profile.php?id=61586641470155" class="text-2xl opacity-80 hover:opacity-100 transition"><i class="fab fa-facebook"></i></a>
+                        <a href="https://x.com/dzumbunu5002_v?s=11" class="text-2xl opacity-80 hover:opacity-100 transition"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.tiktok.com/@elite_titan76?_r=1&_t=ZS-936zdtp4djU" class="text-2xl opacity-80 hover:opacity-100 transition"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.linkedin.com/in/tadiwa-dzumbunu-926623392?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="text-2xl opacity-80 hover:opacity-100 transition"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/elit_etitan?igsh=aGRveXRqNjNlMWs5&utm_source=qr" class="text-2xl opacity-80 hover:opacity-100 transition"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="About US.html" class="opacity-80 hover:opacity-100 transition">About Us</a></li>
+                        <li><a href="Gallery.html" class="opacity-80 hover:opacity-100 transition">Gallery</a></li>
+                        <li><a href="Contact Us.html" class="opacity-80 hover:opacity-100 transition">Contact</a></li>
+                         <li><a href="Calculator.html" class="opacity-80 hover:opacity-100 transition">Quotation</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="opacity-80 hover:opacity-100 transition">Glazing</a></li>
+                        <li><a href="index.html" class="opacity-80 hover:opacity-100 transition">Balustrades</a></li>
+                        <li><a href="index.html" class="opacity-80 hover:opacity-100 transition">Aluminium Doors</a></li>
+                        <li><a href="index.html" class="opacity-80 hover:opacity-100 transition">Aluminium Windows</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Newsletter</h3>
+                    <p class="opacity-80 mb-4">Subscribe to get updates on our latest products and offers.</p>
+                    <form class="space-y-3">
+                        <input type="email" class="form-input" placeholder="Your email">
+                        <button class="btn-primary w-full">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t pt-8 text-center opacity-80" style="border-color: rgba(0,0,0,0.1);">
+                <p>&copy; 2026 Elite Titan Construction. | All rights reserved. | <a href="Terms.html" class="hover:opacity-100">Privacy Policy</a> | <a href="Terms.html" class="hover:opacity-100">Terms of Service</a></p><p>&copy; Amar Altero Web Designs | +263 77 337 5757.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+<!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>
+
+

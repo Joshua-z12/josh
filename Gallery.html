@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELITE TITAN CONSTRUCTION</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+ <!-- Header -->
+    <header id="header">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex items-center space-x-2">
+                    <i class="logo"><img src="img/IMG-20260105-WA0024.jpg"  alt="logo"></i>
+                    <span class="text-1xl font-bold">Elite Titan Construction</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                 <nav class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="Gallery.html" class="nav-link">Gallery</a>
+                    <a href="Calculator.html" class="nav-link">Quotation</a>
+                    <a href="Contact Us.html" class="nav-link">Contact Us</a>
+                    <a href="About US.html" class="nav-link">About Us</a>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <!-- Theme Toggle -->
+                    <div class="theme-toggle" id="themeToggle">
+                        <div class="theme-toggle-slider">
+                            <i class="fas fa-sun text-yellow-500 text-xs"></i>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button class="md:hidden text-2xl" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="flex justify-end mb-8">
+            <button class="text-2xl" id="closeMobileMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="flex flex-col space-y-4">
+            <a href="index.html" class="nav-link text-xl mobile-nav-link">Home</a>
+            <a href="Gallery.html" class="nav-link text-xl mobile-nav-link">Gallery</a>
+            <a href="Calculator.html" class="nav-link text-xl mobile-nav-link">Quotation</a>
+            <a href="Contact Us.html" class="nav-link text-xl mobile-nav-link">Contact Us</a>
+            <a href="About US.html" class="nav-link text-xl mobile-nav-link">About Us</a>
+        </nav>
+    </div>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div id="particles-js"></div>
+        <div class="container mx-auto px-4 hero-content text-center text-white paddingt-1x">
+            <div data-aos="fade-up">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6">Our Gallery</h1>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                    <button class="btn-primary"><a href="#here">Learn more</a></button>
+                   
+                </div>
+            </div>
+
+    </section>
+
+  <!-- Gallery Section -->
+    <section id="gallery" class="py-20">
+        <div class="container mx-auto px-4" id="here">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Project Gallery</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-600 to-cyan-500 mx-auto mb-4"></div>
+                <p class="text-xl opacity-80">Showcasing our finest work</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12" data-aos="fade-up">
+                <button class="btn-primary gallery-filter active" data-filter="all">All Projects</button>
+                <button class="btn-primary gallery-filter" data-filter="residential">Residential</button>
+                <button class="btn-primary gallery-filter" data-filter="commercial">Commercial</button>
+                <button class="btn-primary gallery-filter" data-filter="industrial">Industrial</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="gallery-item" data-category="residential" data-aos="zoom-in">
+                    <img src="img/IMG-20260105-WA0029.jpg" alt="Project 1">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Sliding Aluminium doors</h3>
+                            <p>High grade aluminium</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="commercial" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="img/image25.jpeg" alt="Project 2">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Aluminium Gable</h3>
+                            <p>Above a slinding aluminium door</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="commercial" data-aos="zoom-in" data-aos-delay="100">
+                    <video autoplay muted loop class="absolute top-0 left-0 w-full h-full object-cover z-0">
+        <source src="img/video1.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Innovation-Driven</h3>
+                            <p>clean finishes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="industrial" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/image17.jpeg" alt="Project 3">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Shower Cubicles</h3>
+                            <p>Crafted from high quality glass</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="residential" data-aos="zoom-in">
+                    <img src="img/image8.jpeg" alt="Project 4">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Bi-Fold Aluminium Doors</h3>
+                            <p>Ensure effortless operation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="commercial" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="img/image26.jpeg" alt="Project 5">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Glass Face Glazing</h3>
+                            <p>Let your space shine</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="commercial" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="img/Team.jpeg" alt="Project 5">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Windows</h3>
+                            <p>Let your space shine</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="gallery-item" data-category="industrial" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/image23.jpeg" alt="Project 6">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Aluminium Gable</h3>
+                            <p>Enhance ventilation & natural light</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="gallery-item" data-category="commercial" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="img/Finished work.jpeg" alt="Project 5">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Finished Work</h3>
+                            <p>luxury is found in the details clean lines</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="residential" data-aos="zoom-in">
+                    <img src="img/image19.jpeg" alt="Project 7">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Mirror</h3>
+                            <p>Mirror on the door</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="commercial" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="img/Finished work2.jpeg" alt="Project 5">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">We design</h3>
+                            <p>solutions that redefine modern living</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="commercial" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="img/image14.jpeg" alt="Project 8">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Heavy-DutySliding Door</h3>
+                            <p>Made from durable aluminium</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="industrial" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/image9.jpeg" alt="Project 9">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Bi-fold aluminium doors</h3>
+                            <p>Fill your home with light</p>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="gallery-item" data-category="residential" data-aos="zoom-in">
+                    <img src="img/bifold2.jpeg" alt="Project 7">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Bi-fold aluminium doors</h3>
+                            <p>Maximize natural light</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="commercial" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="img/image5.jpeg" alt="Project 8">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Hinged Doors</h3>
+                            <p>Made from durable aluminium</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="industrial" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/image4.jpeg" alt="Project 9">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Hinged Doors</h3>
+                            <p>Sealed edges keep dust and drafts out.</p>
+                        </div>
+                    </div>
+                </div>
+
+     
+                <div class="gallery-item" data-category="residential" data-aos="zoom-in">
+                    <video autoplay muted loop class="absolute top-0 left-0 w-full h-full object-cover z-0">
+        <source src="img/VID-20260107-WA0035.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Double Hinged Doors</h3>
+                            <p>Smooth-operating hinge</p>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="gallery-item" data-category="industrial" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/hinged doors1.jpeg" alt="Project 9">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Hinged Doors</h3>
+                            <p>Sealed edges keep dust and drafts out.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="industrial" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/team3.jpeg" alt="Project 9">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Industry Knowledge</h3>
+                            <p></p>
+                        </div>
+                    </div>
+                </div>
+
+     
+                <div class="gallery-item" data-category="residential" data-aos="zoom-in">
+                   <img src="img/team4.jpeg" alt="Project 9">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Elite Titan Construction</h3>
+                            <p>Contact us</p>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="gallery-item" data-category="industrial" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/final.jpeg" alt="Project 9">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">High-quality aluminium </h3>
+                            <p></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="industrial" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/image28.jpeg" alt="Project 9">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Face Glazing</h3>
+                            <p>Eye-catching aesthetics.</p>
+                        </div>
+                    </div>
+                </div>
+
+     
+                <div class="gallery-item" data-category="residential" data-aos="zoom-in">
+                   <img src="img/image24.jpeg" alt="Project 9">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Elite Titan Construction</h3>
+                            <p></p>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="gallery-item" data-category="industrial" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/Office partition1.jpeg" alt="Project 9">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">High-quality aluminium </h3>
+                            <p></p>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="gallery-item" data-category="industrial" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/team1.jpeg" alt="Project 9">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Client-Centric</h3>
+                            <p>We bring your ambitions to life</p>
+                        </div>
+                    </div>
+                </div>
+
+     
+                <div class="gallery-item" data-category="residential" data-aos="zoom-in">
+                   <img src="img/team5.jpeg" alt="Project 9">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Elite Titan Construction</h3>
+                            <p>Finished Work</p>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="gallery-item" data-category="industrial" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/team2.jpeg" alt="Project 9">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">High-quality aluminium </h3>
+                            <p></p>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+
+            </div>
+        </div>
+    </section>
+
+  <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/+263782730889" class="whatsapp-float" target="_blank" aria-label="Chat with us on WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="whatsapp-icon">
+    </a>
+    
+
+<!-- Footer -->
+    <footer class="py-12 headc" style="background: var(--card-light); border-top: 1px solid rgba(0,0,0,0.1);">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i class="logo"><img src="img/IMG-20260105-WA0024.jpg"  alt="logo"></i>
+                        <span class="text-2xl font-bold">Elite Titan Construction</span>
+                    </div>
+                    <p class="opacity-80 mb-4">
+                        We live for a challange.
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="https://www.facebook.com/profile.php?id=61586641470155" class="text-2xl opacity-80 hover:opacity-100 transition"><i class="fab fa-facebook"></i></a>
+                        <a href="https://x.com/dzumbunu5002_v?s=11" class="text-2xl opacity-80 hover:opacity-100 transition"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.tiktok.com/@elite_titan76?_r=1&_t=ZS-936zdtp4djU" class="text-2xl opacity-80 hover:opacity-100 transition"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.linkedin.com/in/tadiwa-dzumbunu-926623392?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="text-2xl opacity-80 hover:opacity-100 transition"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/elit_etitan?igsh=aGRveXRqNjNlMWs5&utm_source=qr" class="text-2xl opacity-80 hover:opacity-100 transition"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="About US.html" class="opacity-80 hover:opacity-100 transition">About Us</a></li>
+                        <li><a href="Gallery.html" class="opacity-80 hover:opacity-100 transition">Gallery</a></li>
+                        <li><a href="Contact Us.html" class="opacity-80 hover:opacity-100 transition">Contact</a></li>
+                        <li><a href="Calculator.html" class="opacity-80 hover:opacity-100 transition">Quotation</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="opacity-80 hover:opacity-100 transition">Glazing</a></li>
+                        <li><a href="index.html" class="opacity-80 hover:opacity-100 transition">Balustrades</a></li>
+                        <li><a href="index.html" class="opacity-80 hover:opacity-100 transition">Aluminium Doors</a></li>
+                        <li><a href="index.html" class="opacity-80 hover:opacity-100 transition">Aluminium Windows</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Newsletter</h3>
+                    <p class="opacity-80 mb-4">Subscribe to get updates on our latest products and offers.</p>
+                    <form class="space-y-3">
+                        <input type="email" class="form-input" placeholder="Your email">
+                        <button class="btn-primary w-full">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t pt-8 text-center opacity-80" style="border-color: rgba(0,0,0,0.1);">
+                <p>&copy; 2026 Elite Titan Construction. | All rights reserved. | <a href="Terms.html" class="hover:opacity-100">Privacy Policy</a> | <a href="Terms.html" class="hover:opacity-100">Terms of Service</a></p><p>&copy; Amar Altero Web Designs | +263 77 337 5757.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+<!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>
+
+
